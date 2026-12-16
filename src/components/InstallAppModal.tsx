@@ -57,7 +57,7 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
               <div className="flex items-center gap-2">
                 <h3 className="font-display font-extrabold text-base sm:text-lg">Install ☆MEDIA APP</h3>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-bold font-mono bg-emerald-500/15 text-emerald-500 border border-emerald-500/20">
-                  Universal APK / PWA
+                  Installable PWA
                 </span>
               </div>
               <p className="text-xs text-slate-500 dark:text-zinc-400">
@@ -76,10 +76,10 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
         {/* Tab Navigation */}
         <div className="flex border-b border-slate-200 dark:border-white/10 bg-slate-50/50 dark:bg-[#0a0a0a] px-3 pt-2 gap-1 overflow-x-auto no-scrollbar">
           {[
-            { id: 'android', label: 'Android (APK)', icon: Smartphone },
+            { id: 'android', label: 'Android', icon: Smartphone },
             { id: 'ios', label: 'iPhone / iOS', icon: Apple },
             { id: 'desktop', label: 'PC / Mac / Linux', icon: Monitor },
-            { id: 'apk', label: 'Standalone APK Info', icon: HardDrive },
+            { id: 'apk', label: 'Package / TWA', icon: HardDrive },
           ].map((tab) => {
             const Icon = tab.icon;
             const isSelected = activeTab === tab.id;
@@ -130,7 +130,7 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-zinc-400 leading-relaxed">
-                  Installs as a native APK package directly onto your Android device home screen and app drawer with offline video caching and full-screen camera support.
+                  Installs the app as a standalone Android experience on your home screen and app drawer. It runs as a PWA unless a signed TWA/APK package is generated.
                 </p>
                 <button
                   onClick={handleInstallClick}
@@ -245,10 +245,10 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
               <div className="p-4 rounded-2xl bg-slate-100 dark:bg-[#181818] border border-slate-200 dark:border-white/10 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-slate-800 dark:text-zinc-200">
                   <HardDrive className="w-4 h-4 text-emerald-500" />
-                  <span>Generate Standalone .APK Package</span>
+                  <span>Generate a Signed Android Package</span>
                 </div>
                 <p className="text-slate-600 dark:text-zinc-400 leading-relaxed">
-                  This app includes a complete Google-compliant <strong>Web App Manifest</strong> and <strong>Service Worker</strong> ready for direct Trusted Web Activity (TWA) APK packaging.
+                  This app includes a complete <strong>Web App Manifest</strong> and <strong>Service Worker</strong>. Publishing as a signed APK/TWA requires a public HTTPS URL, an Android signing key, and a Play Store or Bubblewrap/PWA Builder build.
                 </p>
               </div>
 
@@ -256,7 +256,7 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
                 <div className="text-slate-400"># To generate a signing .apk file for Google Play / Sideloading:</div>
                 <div className="text-[#8B5CF6]">1. Visit: https://www.pwabuilder.com</div>
                 <div className="text-[#FF2D75]">2. Paste this app's URL: {window.location.origin}</div>
-                <div className="text-emerald-500">3. Click "Build APK" -> Download signed .apk!</div>
+                <div className="text-emerald-500">3. Click "Build APK", then download the signed package.</div>
               </div>
 
               <div className="grid grid-cols-2 gap-2 text-[11px]">

@@ -960,11 +960,11 @@ export function App() {
           <button
             onClick={() => setInstallModalOpen(true)}
             className="px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-[#8B5CF6]/15 to-[#FF2D75]/15 border border-[#8B5CF6]/30 hover:border-[#8B5CF6]/60 text-slate-800 dark:text-zinc-200 text-xs font-semibold flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors cursor-pointer"
-            title="Install APK for Android / iOS / Desktop"
+            title="Install for Android / iOS / Desktop"
           >
             <Smartphone className="w-3.5 h-3.5 text-[#FF2D75]" />
             <span className="hidden sm:inline">Install App</span>
-            <span className="text-[10px] font-mono px-1 py-0.2 rounded bg-[#FF2D75] text-white font-bold">APK</span>
+            <span className="text-[10px] font-mono px-1 py-0.2 rounded bg-[#FF2D75] text-white font-bold">PWA</span>
           </button>
 
           {currentUser && (
@@ -1194,7 +1194,7 @@ export function App() {
               <div className="min-w-0 flex-1">
                 <p className="text-xs font-bold text-slate-800 dark:text-zinc-200 truncate flex items-center gap-1.5">
                   <span>Install App</span>
-                  <span className="text-[9px] font-mono px-1 py-0.2 rounded bg-[#FF2D75] text-white font-bold">APK</span>
+                  <span className="text-[9px] font-mono px-1 py-0.2 rounded bg-[#FF2D75] text-white font-bold">PWA</span>
                 </p>
                 <p className="text-[10px] text-slate-400 truncate">Android, iOS & Desktop</p>
               </div>
