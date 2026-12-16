@@ -23,6 +23,7 @@ export default defineConfig(() => {
           orientation: 'portrait',
           start_url: '/',
           scope: '/',
+          display_override: ['window-controls-overlay', 'standalone', 'minimal-ui'],
           categories: ['entertainment', 'social', 'multimedia'],
           icons: [
             {
